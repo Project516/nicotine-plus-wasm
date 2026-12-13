@@ -45,6 +45,6 @@
     "access": "public"
   },
   "devDependencies": {
-    "playwright-core": "1.65.0"
+    "playwright-core": "1.65.2"
   }
 }
