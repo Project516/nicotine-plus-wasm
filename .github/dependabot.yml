@@ -1,0 +1,33 @@
+# SPDX-FileCopyrightText: 2026 Project516
+# SPDX-License-Identifier: AGPL-3.0-only
+
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    # Upstream workflows update through release syncs.
+    exclude-paths:
+      - .github/workflows/packaging.yml
+      - .github/workflows/tests.yml
+      - .github/workflows/website.yml
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        patterns: ['*']
+
+  - package-ecosystem: npm
+    directory: /packages/nicotine-plus-wasm
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+
+  - package-ecosystem: pip
+    directory: /relay
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
