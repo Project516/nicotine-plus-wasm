@@ -11,4 +11,4 @@
   with the title as the commit message.
   Upstream syncs use `.github/upstream-release` as their merge base. Update the
   pin only when the corresponding release content lands. Keep the fork README
-  during a sync, and review other upstream conflicts.
+  and Dependabot config during a sync, and review other upstream conflicts.

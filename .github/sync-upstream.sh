@@ -38,7 +38,7 @@ if (( status > 1 )); then
 fi
 tree=${result%%$'\n'*}
 if (( status == 1 )); then
-  conflicts=$(printf '%s\n' "$result" | tail -n +2 | sed '/^$/d; /^README\.md$/d')
+  conflicts=$(printf '%s\n' "$result" | tail -n +2 | sed '/^$/d; /^README\.md$/d; /^\.github\/dependabot\.yml$/d')
   if [[ -n $conflicts ]]; then
     title="Nicotine+ $tag needs a manual sync"
     issue=$(gh issue list --state open --search "$title in:title" --json number,title \
@@ -59,7 +59,7 @@ if (( status == 1 )); then
 fi
 
 git read-tree --reset -u "$tree"
-git restore --source=HEAD --staged --worktree README.md
+git restore --source=HEAD --staged --worktree README.md .github/dependabot.yml
 printf '%s\n' "$tag" "$latest" > "$pin"
 git add "$pin"
 git -c user.name='github-actions[bot]' \
