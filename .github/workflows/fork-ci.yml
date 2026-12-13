@@ -49,6 +49,8 @@ jobs:
           package-manager-cache: false
       - run: npm ci
       - run: npm test
-      - run: npm exec -- playwright-core install --with-deps chromium
       - run: npm run test:browser
+        env:
+          # Preinstalled on the runner image.
+          CHROMIUM_PATH: /usr/bin/google-chrome
       - run: npm pack --dry-run
