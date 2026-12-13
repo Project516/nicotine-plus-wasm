@@ -24,7 +24,8 @@ The decode methods take a complete frame, including the four-byte length field.
 The browser entry runs Pyodide in a module worker and loads the runtime from jsDelivr.
 The JavaScript API requires Chrome or Edge 119+, Firefox 121+, or Safari 17.4+.
 Node.js requires version 22.14 or later.
-To serve the runtime yourself, pass the URL of your Pyodide 314.0.7 distribution as `pyodideIndexURL`.
+To serve the runtime yourself, pass the URL of a Pyodide distribution as `pyodideIndexURL`.
+Its version must match the `pyodide` dependency in `package.json`.
 
 ## Log in through a private relay
 

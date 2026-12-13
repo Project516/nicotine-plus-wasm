@@ -3,10 +3,8 @@
 
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { readFileSync } from 'node:fs';
 import { after, before, test } from 'node:test';
 import { createProtocol } from '@project516/nicotine-plus-wasm';
-import { PYODIDE_VERSION } from '../src/protocol.mjs';
 import {
   connectToPeer, folderContents, frame, initFrame, searchResponse, string, uint8, uint32, uint64,
 } from './frames.mjs';
@@ -14,11 +12,6 @@ import {
 let protocol;
 before(async () => { protocol = await createProtocol(); });
 after(() => protocol?.terminate());
-
-test('the npm and browser entries use the same Pyodide release', () => {
-  const pkg = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
-  assert.equal(PYODIDE_VERSION, pkg.dependencies.pyodide);
-});
 
 test('encodes a login request and decodes success and rejection replies', async () => {
   const checksum = createHash('md5').update('alicedummy').digest('hex');

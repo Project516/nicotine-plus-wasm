@@ -2,7 +2,8 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { createClientConnector } from './client.mjs';
-import { protocolMethods, PYODIDE_VERSION } from './protocol.mjs';
+import { PYODIDE_VERSION } from '../dist/pyodide.mjs';
+import { protocolMethods } from './protocol.mjs';
 
 export { DownloadError, LoginError } from './client.mjs';
 export { connectRelay, login } from './relay.mjs';

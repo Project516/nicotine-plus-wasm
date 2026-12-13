@@ -12,7 +12,7 @@ const files = new Map([
 ]);
 for (const [directory, names] of Object.entries({
   src: ['browser.mjs', 'worker.mjs', 'protocol.mjs', 'engine.mjs', 'relay.mjs', 'client.mjs'],
-  dist: ['python.mjs'],
+  dist: ['python.mjs', 'pyodide.mjs'],
   'node_modules/pyodide': [
     'pyodide.mjs',
     'pyodide.asm.mjs',
