@@ -39,7 +39,7 @@
     "test:browser": "node --test test-browser/browser.test.mjs"
   },
   "dependencies": {
-    "pyodide": "314.0.7"
+    "pyodide": "314.0.8"
   },
   "publishConfig": {
     "access": "public"
