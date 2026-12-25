@@ -12,9 +12,8 @@ uses a self-hosted WebSocket relay for TCP connections.
 
 ## Use
 
-- [npm package](packages/nicotine-plus-wasm/README.md) documents the protocol
-  API. The initial API covers login, search requests, and peer address lookup.
-  Receiving search results and downloading files are still in development.
+- [npm package](packages/nicotine-plus-wasm/README.md) documents the API
+  for login, search, file downloads, and folder browsing.
 - [Relay setup](relay/README.md) covers running a private relay.
 - [Upstream releases](https://github.com/nicotine-plus/nicotine-plus/releases)
   provide the desktop client. This fork tracks upstream's latest stable release.
