@@ -1,7 +1,7 @@
 # Nicotine+ Wasm
 
-Use Nicotine+'s Soulseek protocol codecs in browsers and Node.js.
-The package includes login, search request, and peer address messages.
+Search and download from the Soulseek network in browsers, through a private relay, with Nicotine+'s protocol code.
+The protocol codecs also work on their own in browsers and Node.js.
 
 ```sh
 npm install @project516/nicotine-plus-wasm
