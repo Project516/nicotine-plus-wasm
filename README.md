@@ -1,5 +1,5 @@
 <!--
-SPDX-FileCopyrightText: 2026 Project516
+SPDX-FileCopyrightText: 2026-2027 Project516
 SPDX-License-Identifier: AGPL-3.0-only
 -->
 
